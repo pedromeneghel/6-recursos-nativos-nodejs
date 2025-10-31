@@ -1,0 +1,37 @@
+{
+  "name": "7-recursos-nativos-nodejs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test:jest": "node --experimental-vm-modules node_modules/jest/bin/jest.js ./1-test-runner-integrado/jest/sum.test.js",
+    "test:node": "node --test ./1-test-runner-integrado/nativo/sum.test.js",
+    "env:dotenv": "node ./2-arquivo-env/dotenv/app.js",
+    "env:nativo": "node --env-file=.env ./2-arquivo-env/nativo/app.js",
+    "sqlite:better-sqlite3": "node ./3-banco-sqlite/better-sqlite/database.js",
+    "sqlite:nativo": "node ./3-banco-sqlite/nativo/database.js",
+    "watch:nodemon": "nodemon ./4-watch-mode/nodemon/server.js",
+    "watch:nativo": "node --watch ./4-watch-mode/nativo/server.js",
+    "typescript:lib": "ts-node ./5-typescript/typescript/app.ts",
+    "typescript:nativo": "node --experimental-strip-types ./5-typescript/nativo/app.ts",
+    "http:axios": "node ./6-http-request/axios/api-client.js",
+    "http:nativo": "node ./6-http-request/nativo/api-client.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "jest": "^30.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "axios": "^1.13.1",
+    "better-sqlite3": "^12.4.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
