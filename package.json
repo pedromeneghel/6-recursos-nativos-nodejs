@@ -12,7 +12,7 @@
     "sqlite:nativo": "node ./3-banco-sqlite/nativo/database.js",
     "watch:nodemon": "nodemon ./4-watch-mode/nodemon/server.js",
     "watch:nativo": "node --watch ./4-watch-mode/nativo/server.js",
-    "typescript:lib": "ts-node ./5-typescript/typescript/app.ts",
+    "typescript:lib": "node --loader ts-node/esm ./5-typescript/typescript/app.ts",
     "typescript:nativo": "node --experimental-strip-types ./5-typescript/nativo/app.ts",
     "http:axios": "node ./6-http-request/axios/api-client.js",
     "http:nativo": "node ./6-http-request/nativo/api-client.js"
